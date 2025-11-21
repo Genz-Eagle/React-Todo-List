@@ -42,7 +42,7 @@ function App() {
         <input className=" border-2 m-8 px-4 py-2 rounded text-2xl" type="text" placeholder="Enter Task Here" value={title} onChange={(e)=> {
           setTitle(e.target.value)
         }} />
-      <input className="border-2 m-5 px-4 py-2 rounded text-2xl m-8" placeholder="Enter Description Here" value={desc} onChange={(e) => {
+      <input className="border-2 px-4 py-2 rounded text-2xl m-8" placeholder="Enter Description Here" value={desc} onChange={(e) => {
         setDesc(e.target.value)
       }} />
 
